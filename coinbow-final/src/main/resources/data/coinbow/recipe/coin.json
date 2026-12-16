@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["NN", "NN"],
+  "key": { "N": "minecraft:gold_nugget" },
+  "result": { "id": "coinbow:coin", "count": 1 }
+}
